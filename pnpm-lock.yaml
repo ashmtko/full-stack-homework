@@ -14,6 +14,9 @@ importers:
       react:
         specifier: ^19.0.0
         version: 19.0.0
+      react-broadcast-sync:
+        specifier: ^1.6.0
+        version: 1.6.0(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
       react-dom:
         specifier: ^19.0.0
         version: 19.0.0(react@19.0.0)
@@ -2205,6 +2208,13 @@ packages:
 
   queue-microtask@1.2.3:
     resolution: {integrity: sha512-NuaNSa6flKT5JaSYQzJok04JzTL1CA6aGhv5rfLW3PgqA+M2ChpZQnAC8h8i4ZFkBS8X5RqkDBHA7r4hej3K9A==}
+
+  react-broadcast-sync@1.6.0:
+    resolution: {integrity: sha512-WJjEm9WZOfI4tSpxi8AjZxcd/0Wt8oYr6sKnTHvksrA5/ipsF4PfojzQPqLPUfGgsZCJ3ICRsmBY2CR7J23fJQ==}
+    engines: {node: '>=20.11.1'}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
 
   react-dom@19.0.0:
     resolution: {integrity: sha512-4GV5sHFG0e/0AD4X+ySy6UJd3jVl1iNsNHdpad0qhABJ11twS3TTBnseqsKurKcsNqCEFeGL3uLpVChpIO3QfQ==}
@@ -5344,6 +5354,13 @@ snapshots:
   querystringify@2.2.0: {}
 
   queue-microtask@1.2.3: {}
+
+  react-broadcast-sync@1.6.0(react-dom@19.0.0(react@19.0.0))(react@19.0.0):
+    dependencies:
+      '@babel/runtime': 7.26.9
+      react: 19.0.0
+      react-dom: 19.0.0(react@19.0.0)
+      tslib: 2.8.1
 
   react-dom@19.0.0(react@19.0.0):
     dependencies:
